@@ -1,0 +1,23 @@
+# Ambiente Virtual Python
+.venv/
+
+# Pasta do Dataset (muito grande para o GitHub)
+2_dataset/
+
+# Pasta de Saída (modelos treinados e resultados)
+3_output/
+
+# Arquivos de compilação e executáveis do Darknet
+darknet/obj/
+darknet/darknet
+darknet/libdarknet.so
+darknet/predictions.jpg
+darknet/chart.png
+
+# Arquivos de download
+darknet/*.zip
+darknet/*.conv.29
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
